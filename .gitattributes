@@ -1,0 +1,13 @@
+# Set default behavior for line endings
+* text=auto
+
+# Ensure C# and Razor files use LF line endings
+*.cs text eol=lf
+*.cshtml text eol=lf
+*.razor text eol=lf
+
+# Treat these as binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
